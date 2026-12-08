@@ -3,7 +3,7 @@
 import re, sys
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 
-ALPHA = 175                    # krycie chmurki 0–255 / cloud opacity 0–255
+ALPHA = 245                    # krycie chmurki 0–255 / cloud opacity 0–255
 S = 1400                       # robocza wielkość strony / working page size
 INK, VIOLET, EDGE = (45, 34, 40), (92, 60, 150), (120, 140, 185)
 F = lambda i, s: ImageFont.truetype(f'fonty/Mali-Medium{"Italic" if i else ""}.ttf', s)
