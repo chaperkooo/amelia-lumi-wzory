@@ -51,3 +51,4 @@ Every generation: date, page, references, job ID, result. The full prompt is sto
 - 28f4bccd-aaaf-4c14-9e1a-84529930c0e8: dobry styl, ale tata wygląda jak nastolatek / right style, but Dad looks like a teenager.
 - 789db4bb-ebcc-480c-ba84-2b43439f4410 (1): kandydat, czeka / candidate, waiting. Warstwy: warstwy/s08.json.
 - Wniosek / lesson: dorosłego rysuj ze „Style reference” i dopisz „grown-up man … smaller head, small simple eyes”, --no boy, teenager.
+- 08.12: poprawki str. 8 skryptem warstwy/poprawki_s08.py (kołnierz, klocek, brązowe oczy, brakujący guzik, żółta gwiazdka); *_oryg.png = oryginały. Do druku: przeskalować współrzędne do pełnej jakości. / Page 8 fixes by script; originals kept; rescale coordinates for print.
