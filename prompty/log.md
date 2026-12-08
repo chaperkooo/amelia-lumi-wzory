@@ -52,3 +52,7 @@ Every generation: date, page, references, job ID, result. The full prompt is sto
 - 789db4bb-ebcc-480c-ba84-2b43439f4410 (1): kandydat, czeka / candidate, waiting. Warstwy: warstwy/s08.json.
 - Wniosek / lesson: dorosłego rysuj ze „Style reference” i dopisz „grown-up man … smaller head, small simple eyes”, --no boy, teenager.
 - 08.12: poprawki str. 8 skryptem warstwy/poprawki_s08.py (kołnierz, klocek, brązowe oczy, brakujący guzik, żółta gwiazdka); *_oryg.png = oryginały. Do druku: przeskalować współrzędne do pełnej jakości. / Page 8 fixes by script; originals kept; rescale coordinates for print.
+
+## 08.12.2026 — str. 14 (dzień zoo): ten sam tata / same Dad
+- Quick Edit na 789db4bb/1 („the same man, now without the coat…”) → 0383a3a5-8c35-4ff1-a79e-5ae1f09ca20a, wybrana wersja 1; czeka / waiting.
+- Wniosek / lesson: Quick Edit zachowuje postać przy zmianie ubrania i pozy / Quick Edit keeps the character when changing clothes and pose.

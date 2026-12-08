@@ -1,0 +1,28 @@
+{
+ "plansza": "zrodla/plansza_deszcz.png",
+ "wynik": "strona_14n_warstwy.png",
+ "warstwy": [
+  {
+   "plik": "zrodla/s14_tata.png",
+   "biale": true,
+   "skala": 0.475,
+   "x": 345,
+   "y": 362,
+   "cien": [
+    510,
+    664,
+    95,
+    8
+   ],
+   "usun_biale": [
+    [
+     260,
+     340,
+     380,
+     450
+    ]
+   ]
+  }
+ ],
+ "blask": []
+}
