@@ -1,0 +1,5 @@
+# Próbki stylu chmurek / cloud style samples
+from chmurki import page
+page('../warstwy/strona_08n_warstwy.png', "*A teraz popatrz!* – mówi Lumi. Amelia widzi to, czego inni nie zauważają: biedronkę z dokładnie czterema kropkami i brakujący guzik przy płaszczu taty. – Tato, zgubiłeś guzik! – woła. – Jak ty to robisz? – dziwi się tata. Amelia i Lumi tylko się uśmiechają. To ich sekret.", 'wynik/probka_08.png')
+page('../warstwy/strona_14n_warstwy.png', "Dziś jest dzień zoo. Amelia ma plan: najpierw żyrafy, potem pingwiny, a na końcu lody. Całą noc myślała o tym planie. Ale rano pada deszcz. – Pojedziemy innym razem – mówi tata. Plan znika, cały świat się chwieje, a po policzkach Amelii płyną łzy.", 'wynik/probka_14.png')
+page('../warstwy/strona_19_warstwy.png', "Pod schodami jest ciche miejsce, gdzie nikt nie przychodzi. Nie ma tam dzwonka ani lamp, tylko kurz i półmrok. Amelia siada w kącie i mocno obejmuje kolana. Lumi zwija się obok w małą, ciasną kulkę. Po policzkach Amelii płyną łzy.", 'wynik/probka_19.png')
