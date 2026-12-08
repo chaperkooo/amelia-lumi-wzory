@@ -121,3 +121,9 @@ Panel „Add images” (ikonka po lewej od pola promptu). Kolejność (najnowsze
 - Przy węższym oknie przeglądarki (wysokość 647) duży podgląd ma obrazek w [430,106,934,610] → zrzut 630×630; sklej.py to obsługuje. / Smaller window: zoom region [430,106,934,610].
 - Gwiazdka na koszulce Amelii w warstwach wychodzi czasem pomarańczowa zamiast żółtej. / Shirt star sometimes orange-ish.
 - Miejsce na tekst na stronach 8 i 26 (15.11): edytor raz na stronie 8 (Scale 72%, na dół, mała gumka po górnym pasku, prompt z „one continuous plain dark navy blue floor … filling the whole upper part”). Strona 26 = ta nowa plansza + same twarze ze strony 26 (`warstwy/twarze.py`, sam dopasowuje skalę i położenie). Obie strony dalej identyczne. / Page 8 scaled once in the editor; page 26 = that plate + its own faces via twarze.py.
+## 08.12.2026 — cała książka z chmurkami (próba) / whole book with clouds (proof)
+- Skład / build: `python3 chmurki/zloz.py <folder> [dedykacja.json]` -> PDF PL i EN (32 str. + okładka), tekst v2. Kolejność przy zmianach: `warstwy/sklej.py` -> `strony/naprawy.py` -> `chmurki/zloz.py`.
+- PDF-ów i dedykacji nie wrzucamy do repo (repo jest publiczne). / PDFs and the dedication stay out of the repo (it is public).
+- Naprawione / fixed: strzałka myszki (11, 15), włosy i okno (27), dziurawe buty i zeszyt (22), łata pod stopami (19), kreski (24, 28), żółta gwiazdka na koszulce, chmurki nad głowami (16, 25).
+- Do decyzji / open: biedronki nie widać na str. 6; piżama ma różne wzory (8/26 i 27); Lumi na str. 5, 7, 21 ma inne oczy; str. 14 (zoo, w książce str. 12) czeka na akceptację.
+- Do druku brakuje / still needed for print: obrazki w pełnej jakości (teraz ok. 80 DPI).

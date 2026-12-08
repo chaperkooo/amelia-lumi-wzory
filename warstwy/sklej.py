@@ -9,7 +9,7 @@ def load(p, crop=6):
     im = Image.open(p).convert('RGB'); w, h = im.size
     return im.crop((crop, crop, w - crop, min(h, w) - crop)).resize((700, 700), Image.LANCZOS)
 
-def cutout(p, key=None, min_px=800, biale=False, usun=(), usun_biale=()):
+def cutout(p, key=None, min_px=800, biale=False, usun=(), usun_biale=(), chron=(), usun_szare=()):
     im = load(p)
     a = np.array(remove(im, session=S))[..., 3].astype(float) / 255
     rgb = np.array(im).astype(int)
@@ -23,6 +23,14 @@ def cutout(p, key=None, min_px=800, biale=False, usun=(), usun_biale=()):
         m &= ~z; a = np.where(z, 0, a)
     if key:  # usuń kolor tła/klocka / remove background/block colour
         k = np.array(key); m &= np.abs(rgb - k).sum(-1) > 45
+    for x0, y0, x1, y1 in chron:  # nie dziurawić butów i zeszytu / no holes in shoes and notebook
+        sol = ndimage.binary_fill_holes(ndimage.binary_closing((a > 0.5)[y0:y1, x0:x1], np.ones((7, 7))))
+        if key: sol &= np.abs(rgb[y0:y1, x0:x1] - np.array(key)).sum(-1) > 16   # sam klocek nadal znika / the block still goes
+        m[y0:y1, x0:x1] |= sol; a[y0:y1, x0:x1] = np.maximum(a[y0:y1, x0:x1], sol)
+    for x0, y0, x1, y1 in usun_szare:  # usuń jasną łatę pod stopami / remove the pale patch under the feet
+        z = np.zeros(m.shape, bool); z[y0:y1, x0:x1] = True
+        z &= (rgb.min(-1) > 175) & (rgb.max(-1) - rgb.min(-1) < 30)
+        m &= ~z; a = np.where(z, 0, a)
     m = ndimage.binary_opening(m, np.ones((5, 5)))
     lab, n = ndimage.label(m)
     sizes = ndimage.sum(m, lab, range(1, n + 1))
@@ -66,7 +74,7 @@ def noc(img, okno, gwiazdy=5, seed=3):
     r, g, b = a[..., 0], a[..., 1], a[..., 2]
     x0, y0, x1, y1 = okno
     glass = np.zeros(r.shape, bool); glass[y0:y1, x0:x1] = True
-    glass &= (b > r + 10) & (b > 160)
+    glass &= (b >= r - 4) & (r + g + b > 480)   # także jasne odblaski / light reflections too
     dark = a * np.array([0.42, 0.45, 0.72]) + np.array([8, 8, 22])
     out = np.where(glass[..., None], np.array([30, 38, 90]), dark)
     out = Image.fromarray(out.clip(0, 255).astype(np.uint8)).convert('RGBA')
@@ -88,7 +96,7 @@ if cfg.get('wieczor'): page = wieczor(page)
 if cfg.get('noc'): page = noc(page, cfg['noc'])
 ciemno = np.array([0.86, 0.84, 0.95]) if cfg.get('wieczor') else np.array([0.8, 0.8, 0.92]) if cfg.get('noc') else None
 for L in cfg['warstwy']:
-    c = cutout(L['plik'], L.get('klucz'), biale=L.get('biale', False), usun=L.get('usun', ()), usun_biale=L.get('usun_biale', ()))
+    c = cutout(L['plik'], L.get('klucz'), biale=L.get('biale', False), usun=L.get('usun', ()), usun_biale=L.get('usun_biale', ()), chron=L.get('chron', ()), usun_szare=L.get('usun_szare', ()))
     if ciemno is not None:  # postacie lekko przyciemnione wieczorem i nocą / characters slightly dimmed at dusk and night
         arr = np.array(c).astype(float); arr[..., :3] *= ciemno
         c = Image.fromarray(arr.clip(0, 255).astype(np.uint8), 'RGBA')
