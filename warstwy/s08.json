@@ -1,0 +1,9 @@
+{
+ "plansza": "zrodla/plansza_ogrod.png",
+ "wynik": "strona_08n_warstwy.png",
+ "warstwy": [
+  {"plik": "zrodla/s08_amelia_lumi.png", "biale": true, "skala": 0.62, "x": 40, "y": 250, "cien": [233, 636, 70, 8]},
+  {"plik": "zrodla/s08_tata.png", "biale": true, "skala": 0.62, "x": 292, "y": 252, "cien": [540, 656, 120, 10]}
+ ],
+ "blask": []
+}

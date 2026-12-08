@@ -45,3 +45,9 @@ Every generation: date, page, references, job ID, result. The full prompt is sto
 | 15.11 | okładka (warstwa) | amelia_01_radosna_WZOR + lumi_01 | 0a8fefbd-3f90-4a67-bcb3-87b007d60b9e (0) | kandydat |
 | 15.11 | 8 (miejsce na tekst) | — (edytor na stronie 8: Scale 72%, obrazek na dół, gumka po górnym pasku) | 264cb94e-df21-420b-958a-6038f8dfe847 (1) | kandydat; wersje 0, 2, 3 mają widoczny szew / visible seam |
 | 15.11 | 26 | — (twarze.py: nowa strona 8 + twarze z c3cb5766/0) | — | kandydat |
+
+## 08.12.2026 — nowy tata, str. 8 (numeracja 34 str.) / new Dad, page 8
+- Styl / style reference: amelia_01_radosna_WZOR + leo_01_spokojny_WZOR (slot „Style reference”).
+- 28f4bccd-aaaf-4c14-9e1a-84529930c0e8: dobry styl, ale tata wygląda jak nastolatek / right style, but Dad looks like a teenager.
+- 789db4bb-ebcc-480c-ba84-2b43439f4410 (1): kandydat, czeka / candidate, waiting. Warstwy: warstwy/s08.json.
+- Wniosek / lesson: dorosłego rysuj ze „Style reference” i dopisz „grown-up man … smaller head, small simple eyes”, --no boy, teenager.
