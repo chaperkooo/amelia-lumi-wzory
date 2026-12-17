@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# repo publiczne: bez PDF-ów i dedykacji / public repo: no PDFs or dedication
+*.pdf
+dedykacja*.json

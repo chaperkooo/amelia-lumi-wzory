@@ -1,9 +1,21 @@
 # STAN PRAC — czytaj najpierw / WORK STATUS — read first
-Ostatnia aktualizacja / last update: 15.11.2026, 19:10
+Ostatnia aktualizacja / last update: 17.12.2026 (uporządkowane według notatek z 08.12)
 
-## Gdzie jesteśmy / Where we are
+## Najnowsze / Latest (08.12.2026)
+- Skrypt składa próbną książkę PL i EN: 32 strony + pełna okładka, z białymi chmurkami na tekst. / The script builds PL and EN proofs: 32 pages + full cover, white text clouds.
+- Nowy tata: strona 8 (34 str.) zaakceptowana, strona 14 (34 str., dzień zoo) **czeka na ocenę**. / New Dad: page 8 approved, page 14 waiting.
+- **Uwaga na numery:** „34 str.” to numeracja planowanej wersji 34-stronicowej. Skrypt składa na razie 32 strony: nowa 8 stoi na str. 6, a nowa 14 na str. 12. / "34 str." is the planned 34-page numbering; the script still builds 32 pages.
+
+### Do decyzji autora / Author decisions
+1. Strona 14 (dzień zoo): akceptacja. / Approve page 14.
+2. Dłuższe teksty i 34 strony (ustalone 19.11): w `tekst/` jest nadal wersja na 32 strony. / Longer text and 34 pages: `tekst/` still holds the 32-page version.
+3. Biedronki nie widać na str. 6. / Ladybug not visible on page 6.
+4. Piżama ma różne wzory (8/26 i 27). / Pyjama pattern differs.
+5. Lumi ma inne oczy na str. 5, 7 i 21. / Lumi's eyes differ on pages 5, 7, 21.
+
+## Ilustracje, stan z 15.11 / Illustrations, as of 15.11
 - Wszystkie strony z ilustracjami 3–30 i przód okładki mają ilustracje. / All illustrated pages 3–30 and the front cover have pictures.
-- ZAAKCEPTOWANE wszystkie strony z ilustracjami 3–30 i przód okładki, także nowe wersje stron 8 i 26 z miejscem na tekst (15.11). Nic nie czeka na ocenę. / ALL illustrated pages 3–30 and the front cover are approved, including the new pages 8 and 26. Nothing is waiting.
+- ZAAKCEPTOWANE wszystkie strony z ilustracjami 3–30 i przód okładki, także nowe wersje stron 8 i 26 z miejscem na tekst (15.11). / ALL illustrated pages 3–30 and the front cover are approved, including the new pages 8 and 26.
 - Zasada: to samo miejsce = w 100% to samo tło (metoda WARSTW i twarze.py). / Rule: same place = 100% identical background.
 
 ## Lista stron / Page list (szczegóły: `strony/GOTOWE.md`)
@@ -46,10 +58,9 @@ Folder MJ „KSIAZKA strony gotowe”: zaakceptowane strony + źródła warstw (
 - Długi prompt: „type” zgłasza timeout, ale się wpisuje — odczekaj 30 s i sprawdź zrzutem.
 
 ## Następne kroki / Next steps
-1. Porządki w MJ: usunąć z folderu „KSIAZKA strony gotowe” stare strony 19–21 (stare schody). / Remove old pages 19–21 from the MJ folder.
-2. Strony 1–2: tytułowa (tytuł i autor do ustalenia) i prawa autorskie / dedykacja. / Pages 1–2.
-3. Strona 31 (dla dorosłych, sam tekst) i 32 (pięć obrazków Lumi z emocjami — wzory lumi_01, lumi_02, lumi_03). / Pages 31–32.
-4. Pełna okładka: przód + grzbiet + tył. Wymiary, spad (bleed) i grzbiet sprawdzić na stronie KDP. / Full cover; check KDP specs online.
-5. Składanie PDF wnętrza (PL i EN osobno), tekst z `tekst/tekst_PL.md` i `tekst/tekst_EN.md`. / Build interior PDFs.
-6. Druk: pobrać folder „KSIAZKA strony gotowe” w pełnej jakości (robi użytkownik) i złożyć strony z warstw jeszcze raz. / Download full quality and rebuild layered pages.
-7. Potem: tytuł, opis, słowa kluczowe i kategorie na KDP; kolorowanki. / Then: KDP listing, colouring books.
+1. Decyzje autora z listy na górze. / Author decisions listed at the top.
+2. Jeśli 34 strony: dopisać teksty w `tekst/` i przerobić `chmurki/zloz.py` z 32 na 34 strony (także grzbiet okładki). / If 34 pages: extend the text and update `zloz.py`, including the cover spine.
+3. Druk: pobrać folder MJ „KSIAZKA strony gotowe” w pełnej jakości (robi użytkownik) i złożyć strony jeszcze raz; teraz obrazki mają ok. 80 DPI. / Print: download full quality and rebuild; images are about 80 DPI now.
+4. Porządki w MJ: usunąć z tego folderu stare strony 19–21 (stare schody). / Remove old pages 19–21 from the MJ folder.
+5. Sprawdzić wymiary, spad i grzbiet na stronie KDP. / Check KDP specs online.
+6. Potem: tytuł, opis, słowa kluczowe i kategorie na KDP; kolorowanki. / Then: KDP listing, colouring books.
